@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Streaming UI</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    display:flex;
+    min-height:100vh;
+}
+
+.sidebar{
+    width:200px;
+    background:#1f1f1f;
+    color:white;
+    padding:20px;
+}
+
+.sidebar ul{
+    list-style:none;
+}
+
+.sidebar li{
+    padding:10px 0;
+}
+
+.main{
+    flex:1;
+    display:flex;
+    flex-direction:column;
+}
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 20px;
+    background:#111;
+    color:white;
+}
+
+header nav{
+    display:flex;
+    gap:15px;
+}
+
+.cards{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+    padding:20px;
+}
+
+.card{
+    background:#eaeaea;
+    padding:20px;
+    border-radius:10px;
+    width:calc(33.333% - 10px);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:scale(1.05);
+}
+
+.big{
+    width:calc(66.666% - 10px);
+}
+
+.full{
+    width:100%;
+}
+
+@media (max-width:800px){
+    .card{
+        width:calc(50% - 10px);
+    }
+    .big{
+        width:100%;
+    }
+    .sidebar{
+        display:none;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="sidebar">
+    <h3>Menu</h3>
+    <ul>
+        <li>Home</li>
+        <li>Movies</li>
+        <li>Music</li>
+        <li>Favorites</li>
+    </ul>
+</div>
+
+<div class="main">
+
+<header>
+    <div>MyStream</div>
+    <nav>
+        <div>Home</div>
+        <div>Trending</div>
+        <div>Library</div>
+        <div>Profile</div>
+    </nav>
+</header>
+
+<div class="cards">
+    <div class="card big">Big Card</div>
+    <div class="card">Movie 1</div>
+    <div class="card">Movie 2</div>
+    <div class="card full">Full width card</div>
+    <div class="card">Movie 3</div>
+    <div class="card">Movie 4</div>
+    <div class="card">Movie 5</div>
+</div>
+
+</div>
+
+</body>
+</html>
